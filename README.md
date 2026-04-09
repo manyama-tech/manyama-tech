@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Katlego Manyama 👋
 
-<!--
-**manyama-tech/manyama-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma in Systems Development Student  
+💻 Aspiring Java Developer  
+📍 Pretoria, South Africa  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Java Programming
+- SQL & Databases
+- Problem Solving
+- Microsoft Office
+
+---
+
+## 📂 Projects
+- Java Calculator App (Coming Soon)
+- Student Management System (Coming Soon)
+
+---
+
+## 📫 Contact Me
+Email: katlegomanyama200@gmail.com
