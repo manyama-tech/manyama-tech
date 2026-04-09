@@ -15,7 +15,7 @@
 ---
 
 ## 📂 Projects
-- Java Calculator App (Coming Soon)
+- Java Task Manager app
 - Student Management System (Coming Soon)
 
 ---
